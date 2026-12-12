@@ -74,16 +74,21 @@ html[data-lang="zh"] body {
 .profile .profile-social {
   margin-top: 0.6rem;
   text-align: center;
-  font-size: 1.9rem;
+  font-size: 1.7rem;
 
+  /* Blue-grey icons: slate-500 on the light background, slate-400 on dark. */
   a {
-    color: var(--global-text-color);
+    color: #64748b;
     padding: 0 0.35rem;
 
     &:hover {
       color: var(--global-theme-color);
     }
   }
+}
+
+html[data-theme="dark"] .profile .profile-social a:not(:hover) {
+  color: #94a3b8;
 }
 
 /* al-folio underlines your own name in an author list; bold reads better and
