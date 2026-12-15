@@ -33,7 +33,7 @@ I spent an exchange term at **Nanyang Technological University**, Singapore, whe
 
 Outside of work, I enjoy piano, guitar, singing, photography, and table tennis.
 
-I am planning to apply for **2028 Fall PhD** positions. Feel free to contact me! 👋
+I am planning to apply for **PhD positions starting in Fall 2028**. Feel free to contact me! 👋
 
 </div>
 
