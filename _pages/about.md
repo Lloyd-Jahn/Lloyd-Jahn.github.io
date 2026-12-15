@@ -33,7 +33,7 @@ I spent an exchange term at **Nanyang Technological University**, Singapore, whe
 
 Outside of work, I enjoy piano, guitar, singing, photography, and table tennis.
 
-Feel free to reach out — I am always happy to chat! 👋
+I am planning to apply for **2028 Fall PhD** positions. Feel free to contact me! 👋
 
 </div>
 
@@ -47,6 +47,6 @@ Feel free to reach out — I am always happy to chat! 👋
 
 工作之余，我爱好钢琴、吉他、唱歌、摄影和乒乓球。
 
-欢迎随时联系我，我很乐意与人交流！👋
+我计划申请 **2028 年秋季入学的博士项目**。欢迎随时联系我！👋
 
 </div>
