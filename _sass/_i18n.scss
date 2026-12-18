@@ -76,9 +76,10 @@ html[data-lang="zh"] body {
   text-align: center;
   font-size: 1.7rem;
 
-  /* Blue-grey icons: slate-600 on the light background, slate-400 on dark. */
+  /* Ink-navy icons, a lighter shade of the suit in the profile photo; a pale
+     navy on the dark background. */
   a {
-    color: #475569;
+    color: #2b3560;
     padding: 0 0.35rem;
 
     /* Wider spacing only where the photo column has room for it; below
@@ -94,7 +95,7 @@ html[data-lang="zh"] body {
 }
 
 html[data-theme="dark"] .profile .profile-social a:not(:hover) {
-  color: #94a3b8;
+  color: #a3b2d4;
 }
 
 /* al-folio underlines your own name in an author list; bold reads better and
